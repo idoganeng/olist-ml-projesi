@@ -1,0 +1,9 @@
+# Veri setlerini GitHub'a gönderme
+data/
+*.csv
+
+# Jupyter ve Python geçici dosyaları
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
